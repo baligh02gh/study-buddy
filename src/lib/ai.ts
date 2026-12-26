@@ -7,6 +7,12 @@ export type Message = {
   id: string;
   role: 'user' | 'assistant';
   content: string;
+  flashcards?: Flashcard[];
+};
+
+export type Flashcard = {
+  question: string;
+  answer: string;
 };
 
 async function getModelId(): Promise<string> {

@@ -55,3 +55,8 @@
    > Day 7:
    > - Review supervised learning, regression, classification, decision trees, model evaluation, and neural networks
    > - Practice problems and exercises
+
+## Bonus
+
+- Added a **Clear chat** button to empty the conversation and dismiss any visible error.
+- Added a **Flashcards** mode that requests a JSON array of question/answer pairs and displays each pair as a separate card.
