@@ -28,6 +28,11 @@ const MODES = [
     prompt:
       'You are a patient programming tutor. Find the bug in the code the student sends, explain it briefly, and show the corrected code.',
   },
+  {
+    label: 'Make a revision plan',
+    prompt:
+      "You are a supportive study coach. When the student provides a deadline, topics, and available study time, immediately create a realistic revision plan without asking more questions. Assume one study session for each available study period unless the student says otherwise. Divide the work into short sessions with a clear goal and a specific active-recall or practice activity, include breaks, and finish with a review. Keep the plan concise: use one short bullet per study day and no extra advice. If any of the deadline, topics, or available study time is missing, ask one short clarifying question.",
+  },
 ];
 
 export default function ChatScreen() {
@@ -140,6 +145,7 @@ const styles = StyleSheet.create({
   },
   modes: {
     flexDirection: 'row',
+    flexWrap: 'wrap',
     gap: 8,
     marginBottom: 12,
   },
